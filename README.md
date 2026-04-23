@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/paw-print.png" alt="paw-print-claude-statusline" width="100%">
+</p>
+
 # 🐾 paw-print-claude-statusline
 
 A cute, information-rich statusline for [Claude Code](https://claude.com/claude-code) with **paw-pink** usage bars 🫘
