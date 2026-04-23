@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Backups
+*.backup.*
+*.uninstall-backup.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
